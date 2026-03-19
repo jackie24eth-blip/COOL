@@ -1,0 +1,53 @@
+{
+  "page": "contact",
+  "snapshots": [
+    {
+      "id": "contact-baseline",
+      "name": "Contact — Empty Form",
+      "purpose": "Review contact page with empty form fields, contact info sidebar, and CONTACT nav active.",
+      "priority": "p0",
+      "state": {
+        "name": "",
+        "email": "",
+        "message": "",
+        "submitted": false
+      }
+    },
+    {
+      "id": "contact-filled",
+      "name": "Contact — Form Filled",
+      "purpose": "Review form with all fields filled before submission.",
+      "priority": "p0",
+      "state": {
+        "name": "Alex Chen",
+        "email": "alex@example.com",
+        "message": "Hello, I'm interested in discussing a brand identity project.",
+        "submitted": false
+      }
+    },
+    {
+      "id": "contact-submitted",
+      "name": "Contact — Submitted State",
+      "purpose": "Review post-submission confirmation message and reset link.",
+      "priority": "p0",
+      "state": {
+        "name": "Alex Chen",
+        "email": "alex@example.com",
+        "message": "Hello, I'm interested in discussing a brand identity project.",
+        "submitted": true
+      }
+    },
+    {
+      "id": "contact-partial",
+      "name": "Contact — Partial Form",
+      "purpose": "Review form with only name filled — Send button present, inactive until all fields filled.",
+      "priority": "p1",
+      "state": {
+        "name": "Alex",
+        "email": "",
+        "message": "",
+        "submitted": false
+      }
+    }
+  ]
+}

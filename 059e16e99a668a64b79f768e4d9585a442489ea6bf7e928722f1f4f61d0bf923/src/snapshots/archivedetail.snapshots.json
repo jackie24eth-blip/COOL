@@ -1,0 +1,41 @@
+{
+  "page": "archivedetail",
+  "snapshots": [
+    {
+      "id": "archivedetail-baseline",
+      "name": "Project Detail — Brand Systems",
+      "purpose": "Review full project layout: parallax hero, project name/year, section markers /1 /2 /3, and next project marquee.",
+      "priority": "p0",
+      "state": {
+        "currentSlug": "brand-systems"
+      }
+    },
+    {
+      "id": "archivedetail-ai-interfaces",
+      "name": "Project Detail — AI Interfaces",
+      "purpose": "Review project detail for AI Interfaces project with different hero image.",
+      "priority": "p0",
+      "state": {
+        "currentSlug": "ai-interfaces"
+      }
+    },
+    {
+      "id": "archivedetail-editorial",
+      "name": "Project Detail — Editorial Series",
+      "purpose": "Review editorial series project with photography category styling.",
+      "priority": "p1",
+      "state": {
+        "currentSlug": "editorial-series"
+      }
+    },
+    {
+      "id": "archivedetail-crypto",
+      "name": "Project Detail — Crypto Visual",
+      "purpose": "Review crypto visual project detail and next project navigation.",
+      "priority": "p1",
+      "state": {
+        "currentSlug": "crypto-visual"
+      }
+    }
+  ]
+}

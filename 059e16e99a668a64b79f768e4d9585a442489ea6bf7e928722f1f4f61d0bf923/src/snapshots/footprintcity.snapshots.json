@@ -1,0 +1,92 @@
+{
+  "page": "footprintcity",
+  "snapshots": [
+    {
+      "id": "footprintcity-tokyo",
+      "name": "City Detail — Tokyo",
+      "purpose": "Review Tokyo city page: large city name 'Tokyo' + 'Japan', horizontal card scroll row with 8 mixed cards including multi-photo carousel on photo/food cards.",
+      "priority": "p0",
+      "state": {
+        "cityId": "tokyo",
+        "cityData": {
+          "name": "Tokyo",
+          "country": "Japan",
+          "cards": [
+            { "id": "tk1", "type": "photo", "title": "Shinjuku at Dusk", "photos": ["https://images.unsplash.com/photo-1613487897980-50cc440ce118?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600", "https://images.unsplash.com/photo-1750853369208-342cdddac847?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600", "https://images.unsplash.com/photo-1639054515809-891da98351c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"] },
+            { "id": "tk2", "type": "food", "title": "Tsukiji Tuna", "photos": ["https://images.unsplash.com/photo-1638000181959-db4b4c89c565?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600", "https://images.unsplash.com/photo-1573455494057-12684d151bf4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"], "foodNote": "Otoro sashimi at dawn — nothing compares." },
+            { "id": "tk3", "type": "note", "title": "", "date": "Nov 2023", "note": "The city moves like a perfect machine. Every detail considered — even the silence." },
+            { "id": "tk4", "type": "photo", "title": "Senso-ji Temple", "photos": ["https://images.unsplash.com/photo-1645632001751-0759c19bc0a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"] },
+            { "id": "tk5", "type": "video", "title": "Shibuya Crossing", "image": "https://images.unsplash.com/photo-1573455494185-1c49b918ab28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600" },
+            { "id": "tk6", "type": "food", "title": "Ramen at Ichiran", "photos": ["https://images.unsplash.com/photo-1758881606455-26cc1c2c8de4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"], "foodNote": "Solo booth, perfect broth. A ritual." },
+            { "id": "tk7", "type": "note", "title": "", "date": "Nov 2023", "note": "Konbini culture is unmatched. Bought a coffee at 2am and stood outside watching taxis." },
+            { "id": "tk8", "type": "photo", "title": "Harajuku Side Streets", "photos": ["https://images.unsplash.com/photo-1770062422145-c4c08e1f5cc5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"] }
+          ]
+        }
+      }
+    },
+    {
+      "id": "footprintcity-paris",
+      "name": "City Detail — Paris",
+      "purpose": "Review Paris city page: 'Paris' heading + 'France', 7 mixed content cards including multi-photo photo and food cards.",
+      "priority": "p0",
+      "state": {
+        "cityId": "paris",
+        "cityData": {
+          "name": "Paris",
+          "country": "France",
+          "cards": [
+            { "id": "pa1", "type": "photo", "title": "Le Marais Morning", "photos": ["https://images.unsplash.com/photo-1763142214125-604820520003?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600", "https://images.unsplash.com/photo-1559177612-6a16357e0052?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600", "https://images.unsplash.com/photo-1756674105228-a38734ec856d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"] },
+            { "id": "pa2", "type": "food", "title": "Croissant at Du Pain", "photos": ["https://images.unsplash.com/photo-1766847733852-dc8a272d1e6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600", "https://images.unsplash.com/photo-1756674105261-673149ea8bb4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"], "foodNote": "Still warm. Shattered at first bite. Perfection." },
+            { "id": "pa3", "type": "note", "title": "", "date": "Sep 2023", "note": "Paris rewards slow movement. The best moments are found by not trying." },
+            { "id": "pa4", "type": "photo", "title": "Seine at Golden Hour", "photos": ["https://images.unsplash.com/photo-1575224890151-a198c1c93e2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"] },
+            { "id": "pa5", "type": "video", "title": "Palais Royal Garden", "image": "https://images.unsplash.com/photo-1768295985108-47d5105fb027?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600" },
+            { "id": "pa6", "type": "food", "title": "Wine at Cave à Michel", "photos": ["https://images.unsplash.com/photo-1758243116171-30deeaa2fd1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"], "foodNote": "Natural wine, standing room only, no menu." },
+            { "id": "pa7", "type": "note", "title": "", "date": "Sep 2023", "note": "Everyone told me Paris was overrated. Everyone was wrong." }
+          ]
+        }
+      }
+    },
+    {
+      "id": "footprintcity-barcelona",
+      "name": "City Detail — Barcelona",
+      "purpose": "Review Barcelona city page with multi-photo Sagrada Família carousel card and food card gallery.",
+      "priority": "p0",
+      "state": {
+        "cityId": "barcelona",
+        "cityData": {
+          "name": "Barcelona",
+          "country": "Spain",
+          "cards": [
+            { "id": "bc1", "type": "photo", "title": "Sagrada Família", "photos": ["https://images.unsplash.com/photo-1722434537322-0790ef1a745e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600", "https://images.unsplash.com/photo-1722545331003-bc5507a8bdf8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600", "https://images.unsplash.com/photo-1722433507809-e23f7c4bbf19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"] },
+            { "id": "bc2", "type": "food", "title": "Tapas at El Xampanyet", "photos": ["https://images.unsplash.com/photo-1722434689138-f5c400949085?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600", "https://images.unsplash.com/photo-1756674105291-fe4affba8d3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"], "foodNote": "Pan con tomate and anchovies. Simple perfection." },
+            { "id": "bc3", "type": "note", "title": "", "date": "Jul 2024", "note": "The city breathes architecture. Every corner is a Gaudí echo or a Modernista surprise." },
+            { "id": "bc4", "type": "photo", "title": "Gothic Quarter", "photos": ["https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"] },
+            { "id": "bc5", "type": "video", "title": "La Barceloneta at Sunset", "image": "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600" },
+            { "id": "bc6", "type": "note", "title": "", "date": "Jul 2024", "note": "Mercado de la Boqueria before 9am. That is the only way to experience it." }
+          ]
+        }
+      }
+    },
+    {
+      "id": "footprintcity-newyork",
+      "name": "City Detail — New York",
+      "purpose": "Review New York city page layout and card variety including video and note cards.",
+      "priority": "p1",
+      "state": {
+        "cityId": "newyork",
+        "cityData": {
+          "name": "New York",
+          "country": "USA",
+          "cards": [
+            { "id": "ny1", "type": "photo", "title": "Lower East Side", "photos": ["https://images.unsplash.com/photo-1683318854956-e0271a2be82d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"] },
+            { "id": "ny2", "type": "food", "title": "Bagel at Russ & Daughters", "photos": ["https://images.unsplash.com/photo-1683318854827-39c8b3f5060f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"], "foodNote": "Lox, cream cheese, capers. A religious experience." },
+            { "id": "ny3", "type": "note", "title": "", "date": "Mar 2024", "note": "The energy is relentless. You absorb it whether you want to or not." },
+            { "id": "ny4", "type": "video", "title": "Manhattan at Night", "image": "https://images.unsplash.com/photo-1755825172148-b86be706e264?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600" },
+            { "id": "ny5", "type": "photo", "title": "Williamsburg Morning", "photos": ["https://images.unsplash.com/photo-1683318854628-a185b5c5a1c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"] },
+            { "id": "ny6", "type": "note", "title": "", "date": "Mar 2024", "note": "Jazz at Small's until 3am. The kind of evening that resets everything." }
+          ]
+        }
+      }
+    }
+  ]
+}

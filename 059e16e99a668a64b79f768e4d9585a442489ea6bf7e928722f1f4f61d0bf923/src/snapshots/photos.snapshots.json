@@ -1,0 +1,49 @@
+{
+  "page": "photos",
+  "snapshots": [
+    {
+      "id": "photos-baseline",
+      "name": "Photos — Scatter Layout Default",
+      "purpose": "Review white background, 'Photos' mega text, scattered photos, black dot, and scroll/drag label with zero pan offset.",
+      "priority": "p0",
+      "state": {
+        "isDragging": false,
+        "panX": 0,
+        "panY": 0
+      }
+    },
+    {
+      "id": "photos-dragging",
+      "name": "Photos — Active Drag State",
+      "purpose": "Review cursor change to grabbing during active drag interaction.",
+      "priority": "p0",
+      "state": {
+        "isDragging": true,
+        "panX": -200,
+        "panY": -100
+      }
+    },
+    {
+      "id": "photos-panned-right",
+      "name": "Photos — Canvas Panned Right",
+      "purpose": "Review canvas translated to reveal photos in the right portion of the scatter layout.",
+      "priority": "p1",
+      "state": {
+        "isDragging": false,
+        "panX": -600,
+        "panY": -150
+      }
+    },
+    {
+      "id": "photos-panned-deep",
+      "name": "Photos — Canvas Panned Deep",
+      "purpose": "Review canvas at maximum pan offset, revealing far-edge photos.",
+      "priority": "p1",
+      "state": {
+        "isDragging": false,
+        "panX": -1200,
+        "panY": -500
+      }
+    }
+  ]
+}

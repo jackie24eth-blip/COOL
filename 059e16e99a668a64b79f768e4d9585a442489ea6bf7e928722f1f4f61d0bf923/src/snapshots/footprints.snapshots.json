@@ -1,0 +1,41 @@
+{
+  "page": "footprints",
+  "snapshots": [
+    {
+      "id": "footprints-baseline",
+      "name": "Footprints — Default State",
+      "purpose": "Review world map with city markers, city card strip, and nav with FOOTPRINTS active.",
+      "priority": "p0",
+      "state": {
+        "selectedCityId": "tokyo"
+      }
+    },
+    {
+      "id": "footprints-paris-selected",
+      "name": "Footprints — Paris Selected",
+      "purpose": "Review selected city state: black border on city card, highlighted map marker.",
+      "priority": "p0",
+      "state": {
+        "selectedCityId": "paris"
+      }
+    },
+    {
+      "id": "footprints-seoul-selected",
+      "name": "Footprints — Seoul Selected",
+      "purpose": "Review alternate city selection state.",
+      "priority": "p1",
+      "state": {
+        "selectedCityId": "seoul"
+      }
+    },
+    {
+      "id": "footprints-hongkong-selected",
+      "name": "Footprints — Hong Kong Selected",
+      "purpose": "Review city card with multi-tag layout.",
+      "priority": "p1",
+      "state": {
+        "selectedCityId": "hongkong"
+      }
+    }
+  ]
+}

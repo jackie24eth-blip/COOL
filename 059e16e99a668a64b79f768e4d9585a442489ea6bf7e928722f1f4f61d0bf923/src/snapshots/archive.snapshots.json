@@ -1,0 +1,45 @@
+{
+  "page": "archive",
+  "snapshots": [
+    {
+      "id": "archive-baseline",
+      "name": "Archive — Scatter Canvas Default",
+      "purpose": "Review white canvas with 'Archive' mega title centered, scattered photos at various positions, grab cursor, scroll/drag label.",
+      "priority": "p0",
+      "state": {
+        "isDragging": false,
+        "hoveredSlug": ""
+      }
+    },
+    {
+      "id": "archive-photo-hovered",
+      "name": "Archive — Photo Hovered",
+      "purpose": "Review hover state: photo opacity lifts to 1.0 from 0.85, cursor switches to pointer, photo elevates z-index.",
+      "priority": "p0",
+      "state": {
+        "isDragging": false,
+        "hoveredSlug": "brand-systems"
+      }
+    },
+    {
+      "id": "archive-dragging",
+      "name": "Archive — Active Drag/Pan State",
+      "purpose": "Review grabbing cursor during active canvas pan drag.",
+      "priority": "p1",
+      "state": {
+        "isDragging": true,
+        "hoveredSlug": ""
+      }
+    },
+    {
+      "id": "archive-center-photo-hovered",
+      "name": "Archive — Center-Area Photo Hovered",
+      "purpose": "Review hover state on a photo near the Archive title text.",
+      "priority": "p1",
+      "state": {
+        "isDragging": false,
+        "hoveredSlug": "light-studies"
+      }
+    }
+  ]
+}

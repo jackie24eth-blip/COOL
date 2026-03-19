@@ -1,0 +1,45 @@
+{
+  "page": "about",
+  "snapshots": [
+    {
+      "id": "about-baseline",
+      "name": "About — Default State",
+      "purpose": "Review Möbius-style about page: massive 'I am / Jackie.' display text, two body paragraphs, info grid on white background.",
+      "priority": "p0",
+      "state": {
+        "_hydrated": true,
+        "navFocused": false
+      }
+    },
+    {
+      "id": "about-nav-focused",
+      "name": "About — Nav Focused",
+      "purpose": "Review minimal top-right nav active state: ABOUT label underlined, other items at reduced opacity.",
+      "priority": "p0",
+      "state": {
+        "_hydrated": true,
+        "navFocused": true
+      }
+    },
+    {
+      "id": "about-empty-state",
+      "name": "About — Pre-mount State",
+      "purpose": "Review page structure renders correctly before any interaction, all static content visible.",
+      "priority": "p1",
+      "state": {
+        "_hydrated": false,
+        "navFocused": false
+      }
+    },
+    {
+      "id": "about-hydrated-focused",
+      "name": "About — Hydrated with Nav",
+      "purpose": "Review hydrated state combined with nav focus for full nav rendering.",
+      "priority": "p1",
+      "state": {
+        "_hydrated": false,
+        "navFocused": true
+      }
+    }
+  ]
+}
