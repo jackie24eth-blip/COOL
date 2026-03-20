@@ -1,0 +1,12 @@
+{
+  "page": "services",
+  "snapshots": [
+    {
+      "id": "services-baseline",
+      "name": "Services — Default State",
+      "purpose": "Review three-column layout: Design / BD / MKT with descriptions and Get in Touch links, SERVICES nav active.",
+      "priority": "p0",
+      "state": {}
+    }
+  ]
+}

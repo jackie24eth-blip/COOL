@@ -1,0 +1,78 @@
+{
+  "page": "index",
+  "snapshots": [
+    {
+      "id": "index-baseline",
+      "name": "Homepage — Hero Default",
+      "purpose": "Review hero section: floating pill nav at top, layered photo stack center-right, massive J. at bottom. All sections below are populated from store.",
+      "priority": "p0",
+      "state": {
+        "_hydrated": true,
+        "activeWorkIndex": 0,
+        "isArchiveOpen": false,
+        "designWorks": [
+          { "id": "brand-identity", "label": "A/", "title": "Brand Identity & Visual Systems", "description": "End-to-end brand development for a lifestyle hospitality group.", "image": "https://images.unsplash.com/photo-1695634365024-b7513447e4f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900" },
+          { "id": "editorial-design", "label": "B/", "title": "Editorial & Campaign Design", "description": "Art direction and design for a quarterly print and digital publication.", "image": "https://images.unsplash.com/photo-1695634364918-9da9f2f3eeeb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900" },
+          { "id": "digital-experience", "label": "C/", "title": "Digital Experience & Interface", "description": "Design direction for a boutique e-commerce platform.", "image": "https://images.unsplash.com/photo-1558707538-c56435bdcdf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900" }
+        ]
+      }
+    },
+    {
+      "id": "index-no-data",
+      "name": "Homepage — Empty Store Fallback",
+      "purpose": "Verify page renders without crashing when all data arrays are empty: city cards hidden, DesignArchiveSection returns null, Services grid is empty.",
+      "priority": "p0",
+      "state": {
+        "_hydrated": true,
+        "activeWorkIndex": 0,
+        "isArchiveOpen": false,
+        "cities": [],
+        "designWorks": [],
+        "services": []
+      }
+    },
+    {
+      "id": "index-work-index-1",
+      "name": "Design Archive — Second Work Selected",
+      "purpose": "Review Design Archive section with activeWorkIndex=1: second item highlighted in accordion list, its description expanded, and corresponding image preview shown.",
+      "priority": "p1",
+      "state": {
+        "_hydrated": true,
+        "activeWorkIndex": 1,
+        "isArchiveOpen": false,
+        "designWorks": [
+          { "id": "brand-identity", "label": "A/", "title": "Brand Identity & Visual Systems", "description": "End-to-end brand development for a lifestyle hospitality group.", "image": "https://images.unsplash.com/photo-1695634365024-b7513447e4f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900" },
+          { "id": "editorial-design", "label": "B/", "title": "Editorial & Campaign Design", "description": "Art direction and design for a quarterly print and digital publication.", "image": "https://images.unsplash.com/photo-1695634364918-9da9f2f3eeeb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900" },
+          { "id": "digital-experience", "label": "C/", "title": "Digital Experience & Interface", "description": "Design direction for a boutique e-commerce platform.", "image": "https://images.unsplash.com/photo-1558707538-c56435bdcdf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900" }
+        ]
+      }
+    },
+    {
+      "id": "index-work-index-2",
+      "name": "Design Archive — Third Work Selected",
+      "purpose": "Review Design Archive section with activeWorkIndex=2: third item highlighted, description expanded, and third image preview shown.",
+      "priority": "p1",
+      "state": {
+        "_hydrated": true,
+        "activeWorkIndex": 2,
+        "isArchiveOpen": false,
+        "designWorks": [
+          { "id": "brand-identity", "label": "A/", "title": "Brand Identity & Visual Systems", "description": "End-to-end brand development for a lifestyle hospitality group.", "image": "https://images.unsplash.com/photo-1695634365024-b7513447e4f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900" },
+          { "id": "editorial-design", "label": "B/", "title": "Editorial & Campaign Design", "description": "Art direction and design for a quarterly print and digital publication.", "image": "https://images.unsplash.com/photo-1695634364918-9da9f2f3eeeb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900" },
+          { "id": "digital-experience", "label": "C/", "title": "Digital Experience & Interface", "description": "Design direction for a boutique e-commerce platform.", "image": "https://images.unsplash.com/photo-1558707538-c56435bdcdf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900" }
+        ]
+      }
+    },
+    {
+      "id": "index-archive-drawer-open",
+      "name": "Archive Drawer Open",
+      "purpose": "Review the right-side sliding archive drawer: dark overlay, drawer with Archive title and vertical project list (title, category, year per item), close button top-right, ARCHIVE nav link shows active black pill state.",
+      "priority": "p0",
+      "state": {
+        "_hydrated": true,
+        "activeWorkIndex": 0,
+        "isArchiveOpen": true
+      }
+    }
+  ]
+}

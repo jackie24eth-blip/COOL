@@ -1,0 +1,181 @@
+{
+  "profile": {
+    "name": "ALEX CHEN",
+    "nameDisplay": "ALEX CHEN",
+    "tagline": "Multidisciplinary Creative & Storyteller.",
+    "location": "HONG KONG",
+    "time": "GMT+8",
+    "email": "hello@alexchen.co",
+    "social": {
+      "twitter": "https://twitter.com/alexchen",
+      "instagram": "https://instagram.com/alexchen",
+      "behance": "https://behance.net/alexchen",
+      "pinterest": "https://pinterest.com/alexchen"
+    }
+  },
+  "modules": [
+    {
+      "id": "photography",
+      "label": "Photography",
+      "description": "Documentary & editorial photography across 30+ cities.",
+      "image": "https://images.unsplash.com/photo-1770062422145-c4c08e1f5cc5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800"
+    },
+    {
+      "id": "footprints",
+      "label": "Footprints",
+      "description": "A record of places lived, explored, and savoured.",
+      "image": "https://images.unsplash.com/photo-1771243107732-44dc8cdf6231?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800"
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "description": "Brand identities, visual systems, and digital experiences.",
+      "image": "https://images.unsplash.com/photo-1558707538-c56435bdcdf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800"
+    },
+    {
+      "id": "services",
+      "label": "Services",
+      "description": "Design direction, business development, and marketing strategy.",
+      "image": "https://images.unsplash.com/photo-1649000808933-1f4aac7cad9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800"
+    }
+  ],
+  "cities": [
+    {
+      "id": "tokyo",
+      "name": "Tokyo",
+      "coordinates": [139.6917, 35.6895],
+      "image": "https://images.unsplash.com/photo-1758881606455-26cc1c2c8de4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+      "tags": ["Ramen", "Tsukiji Market", "Izakaya"]
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "coordinates": [2.3522, 48.8566],
+      "image": "https://images.unsplash.com/photo-1575224890151-a198c1c93e2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+      "tags": ["Croissant", "Marais", "Wine"]
+    },
+    {
+      "id": "newyork",
+      "name": "New York",
+      "coordinates": [-74.006, 40.7128],
+      "image": "https://images.unsplash.com/photo-1755825172148-b86be706e264?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+      "tags": ["Bagels", "Brooklyn", "Jazz"]
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "coordinates": [-0.1276, 51.5074],
+      "image": "https://images.unsplash.com/photo-1724177910122-e896738bb9b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+      "tags": ["Pub", "Borough Market", "Tea"]
+    },
+    {
+      "id": "bangkok",
+      "name": "Bangkok",
+      "coordinates": [100.5018, 13.7563],
+      "image": "https://images.unsplash.com/photo-1643369540597-b5744024a0aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+      "tags": ["Street Food", "Temple", "Mango Sticky Rice"]
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "coordinates": [103.8198, 1.3521],
+      "image": "https://images.unsplash.com/photo-1596938131106-fa297da27740?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+      "tags": ["Hawker Centre", "Gardens", "Chilli Crab"]
+    },
+    {
+      "id": "barcelona",
+      "name": "Barcelona",
+      "coordinates": [2.1734, 41.3851],
+      "image": "https://images.unsplash.com/photo-1635275045441-0902be543256?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+      "tags": ["Tapas", "Gaudí", "Vermouth"]
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "coordinates": [4.9041, 52.3676],
+      "image": "https://images.unsplash.com/photo-1605814968239-4d05d614659c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+      "tags": ["Stroopwafel", "Canals", "Rijksmuseum"]
+    },
+    {
+      "id": "seoul",
+      "name": "Seoul",
+      "coordinates": [126.978, 37.5665],
+      "image": "https://images.unsplash.com/photo-1573132400985-ea2f6d73b9b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+      "tags": ["Korean BBQ", "Bukchon", "Hongdae"]
+    },
+    {
+      "id": "hongkong",
+      "name": "Hong Kong",
+      "coordinates": [114.1694, 22.3193],
+      "image": "https://images.unsplash.com/photo-1534198469756-b4f4586e5e9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+      "tags": ["Dim Sum", "Wan Chai", "Cha Chaan Teng"]
+    }
+  ],
+  "designWorks": [
+    {
+      "id": "brand-identity",
+      "label": "A/",
+      "title": "Brand Identity & Visual Systems",
+      "description": "End-to-end brand development for a lifestyle hospitality group. Crafted a visual language that bridges heritage craftsmanship with contemporary minimalism — from logotype to full environmental application across 12 locations.",
+      "image": "https://images.unsplash.com/photo-1695634365024-b7513447e4f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900"
+    },
+    {
+      "id": "editorial-design",
+      "title": "Editorial & Campaign Design",
+      "label": "B/",
+      "description": "Art direction and design for a quarterly print and digital publication covering culture, food, and travel across Asia. Typography-led layouts with a considered editorial hierarchy and photographic integration.",
+      "image": "https://images.unsplash.com/photo-1695634364918-9da9f2f3eeeb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900"
+    },
+    {
+      "id": "digital-experience",
+      "title": "Digital Experience & Interface",
+      "label": "C/",
+      "description": "Design direction for a boutique e-commerce platform specialising in independent Asian fashion labels. Focus on storytelling through product presentation, with custom photography integration and gesture-based navigation.",
+      "image": "https://images.unsplash.com/photo-1558707538-c56435bdcdf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900"
+    }
+  ],
+  "services": [
+    {
+      "id": "design",
+      "icon": "Palette",
+      "title": "Design",
+      "subtitle": "Visual & Brand Direction",
+      "description": "Brand identity, visual systems, editorial design, art direction, and digital experience. From initial concept to final asset delivery.",
+      "cta": "Get in Touch"
+    },
+    {
+      "id": "bd",
+      "icon": "Handshake",
+      "title": "BD",
+      "subtitle": "Business Development",
+      "description": "Strategic partnerships, market entry consulting, and business development for creative agencies and lifestyle brands expanding in Asia.",
+      "cta": "Get in Touch"
+    },
+    {
+      "id": "mkt",
+      "icon": "Megaphone",
+      "title": "MKT",
+      "subtitle": "Marketing Strategy",
+      "description": "Brand narrative, content strategy, campaign planning, and influencer partnerships. Audience-first marketing built around genuine storytelling.",
+      "cta": "Get in Touch"
+    }
+  ],
+  "photos": [
+    {"id": "p1", "src": "https://images.unsplash.com/photo-1770062422145-c4c08e1f5cc5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800", "orientation": "portrait"},
+    {"id": "p2", "src": "https://images.unsplash.com/photo-1771243107732-44dc8cdf6231?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200", "orientation": "landscape"},
+    {"id": "p3", "src": "https://images.unsplash.com/photo-1770062422093-ae32c8fed2a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800", "orientation": "portrait"},
+    {"id": "p4", "src": "https://images.unsplash.com/photo-1764018543587-d41a1fab4eb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800", "orientation": "portrait"},
+    {"id": "p5", "src": "https://images.unsplash.com/photo-1758395455832-d43a0d0d5633?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200", "orientation": "landscape"},
+    {"id": "p6", "src": "https://images.unsplash.com/photo-1763551229504-eba5824c8d13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800", "orientation": "portrait"},
+    {"id": "p7", "src": "https://images.unsplash.com/photo-1771072426459-1ab467cd80f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800", "orientation": "portrait"},
+    {"id": "p8", "src": "https://images.unsplash.com/photo-1767692640383-0fb99e7340c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200", "orientation": "landscape"},
+    {"id": "p9", "src": "https://images.unsplash.com/photo-1762504013915-c1faf57f291b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800", "orientation": "portrait"},
+    {"id": "p10", "src": "https://images.unsplash.com/photo-1769650795529-18ad9d78cd5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800", "orientation": "portrait"},
+    {"id": "p11", "src": "https://images.unsplash.com/photo-1772553164498-a531bbbc135e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200", "orientation": "landscape"},
+    {"id": "p12", "src": "https://images.unsplash.com/photo-1766299231533-27fb998d1a6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800", "orientation": "portrait"},
+    {"id": "p13", "src": "https://images.unsplash.com/photo-1729528954244-c0004f5f5fea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800", "orientation": "portrait"},
+    {"id": "p14", "src": "https://images.unsplash.com/photo-1761622788553-63a2eed18116?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200", "orientation": "landscape"},
+    {"id": "p15", "src": "https://images.unsplash.com/photo-1675992002438-3c1bd64c032e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1200", "orientation": "landscape"}
+  ],
+  "heroImage": "https://images.unsplash.com/photo-1702259964735-3d3c53800cd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1920"
+}
